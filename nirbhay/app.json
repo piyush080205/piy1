@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Nirbhay",
+    "slug": "nirbhay",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nirbhay",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0F1115",
+    "splash": {
+      "backgroundColor": "#0F1115",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.nirbhay.app",
+      "backgroundColor": "#0F1115"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nirbhay.app"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
